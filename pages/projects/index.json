@@ -1,6 +1,21 @@
 {
     "files": [
         {
+            "file": "opencapture.html",
+            "source": "opencapture.md",
+            "slug": "opencapture",
+            "title": "OpenCapture",
+            "date": "2026-12-12",
+            "tags": [
+                "PIV",
+                "Software"
+            ],
+            "summary": "An open source image acquisition software for particle image velocimetry (PIV).",
+            "externalUrl": "https://erichz.net/opencapture",
+            "wordCount": 21,
+            "readingTimeMinutes": 1
+        },
+        {
             "file": "openpiv.html",
             "source": "openpiv.md",
             "slug": "openpiv",
@@ -13,21 +28,6 @@
             "summary": "An open source software for digital particle image velocimetry (PIV).",
             "externalUrl": "https://github.com/OpenPIV/openpiv-python",
             "wordCount": 24,
-            "readingTimeMinutes": 1
-        },
-        {
-            "file": "opencapture.html",
-            "source": "opencapture.md",
-            "slug": "opencapture",
-            "title": "OpenSync",
-            "date": "2026-11-12",
-            "tags": [
-                "PIV",
-                "Software"
-            ],
-            "summary": "An open source image acquisition software for particle image velocimetry (PIV).",
-            "externalUrl": "https://erichz.net/opencapture",
-            "wordCount": 21,
             "readingTimeMinutes": 1
         },
         {

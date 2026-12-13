@@ -1,6 +1,6 @@
 ---
-title: OpenSync
-date: 2026-11-12
+title: OpenCapture
+date: 2026-12-12
 tags: [PIV, Software]
 summary: An open source image acquisition software for particle image velocimetry (PIV).
 externalUrl: https://erichz.net/opencapture
