@@ -16,6 +16,21 @@
             "readingTimeMinutes": 1
         },
         {
+            "file": "opencapture.html",
+            "source": "opencapture.md",
+            "slug": "opencapture",
+            "title": "OpenSync",
+            "date": "2026-11-12",
+            "tags": [
+                "PIV",
+                "Software"
+            ],
+            "summary": "An open source image acquisition software for particle image velocimetry (PIV).",
+            "externalUrl": "https://erichz.net/opencapture",
+            "wordCount": 21,
+            "readingTimeMinutes": 1
+        },
+        {
             "file": "opensync.html",
             "source": "opensync.md",
             "slug": "opensync",
@@ -26,7 +41,7 @@
                 "Hardware"
             ],
             "summary": "An open source, open hardware synchronizer for particle image velocimetry (PIV).",
-            "externalUrl": "https://erichz.net/OpenSync",
+            "externalUrl": "https://erichz.net/opensync",
             "wordCount": 17,
             "readingTimeMinutes": 1
         }
