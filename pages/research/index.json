@@ -1,6 +1,22 @@
 {
     "files": [
         {
+            "file": "research-ot-maryland-water.html",
+            "source": "research-ot-maryland-water.md",
+            "slug": "research-ot-maryland-water",
+            "title": "Limited Operator Awareness of Maryland's Mandatory EPA Cybersecurity Training",
+            "date": "2026-12-16",
+            "tags": [
+                "Cybersecurity",
+                "Critical Infrastructure",
+                "Water Treatment",
+                "Public Policy"
+            ],
+            "summary": "Although the course is free and required by state rules, informal discussions with certified Maryland operators suggest that many frontline staff may be unaware of the mandatory EPA training, as well as EPA's free Operational Technology (OT) courses and utility evaluations.",
+            "wordCount": 1267,
+            "readingTimeMinutes": 7
+        },
+        {
             "file": "project-future.html",
             "source": "project-future.md",
             "slug": "project-future",
